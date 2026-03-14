@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+target/
+*.lock
+
+# Build outputs
+raziel
+raziel-cli
+r
+
+# Database
+*.db
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+.AppleDouble
+LSOverride
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env

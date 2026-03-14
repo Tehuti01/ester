@@ -1,0 +1,21 @@
+# Raziel v1.0 Global Configuration
+# Absolute adherence to Phi Ratio (Φ = 1.618)
+
+[swarm]
+hierarchy = "1-5-10"
+context_window = 1000000
+language_trinity = ["TypeScript", "Rust", "Python"]
+
+[aesthetic_governance]
+indent_scale = "fibonacci" # 2, 3, 5, 8
+max_function_length = 21
+max_module_density = 34
+max_directory_depth = 5
+
+[api_vault]
+rotation_strategy = "round-robin"
+providers = ["nvidia", "nebius", "gemini"]
+
+[multimodal]
+vision = "nano-banana-2"
+voice = "hume-tada"

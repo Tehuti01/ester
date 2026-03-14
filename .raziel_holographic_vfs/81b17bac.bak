@@ -1,0 +1,4 @@
+[SIMULATED qwen2.5:4b]
+Generating Sovereign Kubernetes Manifests...
+apiVersion: kaivalya.raziel/v99.0
+kind: SovereignSync

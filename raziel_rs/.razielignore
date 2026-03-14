@@ -1,0 +1,24 @@
+# RAZIEL_IGNORE: Sovereign Exclusion Rules
+
+# Binary & Cache
+target/
+.git/
+node_modules/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Diagnostic/Temp
+/tmp/
+*.log
+swarm_test_report.md
+diagnostic.rs
+EOF
+
+# Exclude large media
+*.png
+*.jpg
+*.gif
+*.mp4

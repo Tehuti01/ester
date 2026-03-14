@@ -1,0 +1,10 @@
+[package]
+name = "raziel_gui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dioxus = { version = "0.7.3", features = ["desktop"] }
+lucide-dioxus = "2.577.0"
+serde = { version = "1.0.228", features = ["derive"] }
+tokio = { version = "1.50.0", features = ["full"] }
